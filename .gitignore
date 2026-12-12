@@ -1,0 +1,10 @@
+/node_modules/
+/vendor/
+.phpunit.result.cache
+*.zip
+*.log
+.env
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

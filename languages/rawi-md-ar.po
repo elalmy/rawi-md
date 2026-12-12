@@ -1,0 +1,1031 @@
+# Arabic translation for Rawi MD.
+# Copyright (C) 2026 Ahmed Abdelhamed
+# This file is distributed under the same license as the plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Rawi MD 1.3.0\n"
+"Report-Msgid-Bugs-To: https://ahmed-abdelhamed.com/\n"
+"POT-Creation-Date: 2026-08-15 10:00+0000\n"
+"PO-Revision-Date: 2026-11-20 10:00+0000\n"
+"Last-Translator: Ahmed Abdelhamed\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+msgid "Rawi MD is not converting anything."
+msgstr "إضافة Rawi MD لا تُحوِّل أي محتوى."
+
+msgid "Your PHP build is missing the DOM extension (php-xml), which the converter needs. Ask your host to enable it. Until then the plugin stays out of the way and every request is answered with your normal HTML."
+msgstr "نسخة PHP لديك ينقصها امتداد DOM ‏(php-xml) وهو ضروري للتحويل. اطلب من شركة الاستضافة تفعيله. وإلى أن يتم ذلك تبقى الإضافة خارج المسار تمامًا، ويُرَد على كل طلب بصفحة HTML المعتادة."
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Rawi MD"
+msgstr "راوي MD"
+
+msgid "Reports"
+msgstr "التقارير"
+
+msgid "Server rules"
+msgstr "قواعد الخادم"
+
+msgid "Active"
+msgstr "تعمل"
+
+msgid "Not converting"
+msgstr "لا تُحوِّل"
+
+msgid "Your content, served as Markdown to the AI agents that ask for it."
+msgstr "محتواك يُقدَّم بصيغة Markdown لوكلاء الذكاء الاصطناعي الذين يطلبونه."
+
+msgid "Settings saved. The Markdown cache was rebuilt."
+msgstr "تم حفظ الإعدادات، وأُعيد بناء ذاكرة Markdown المؤقتة."
+
+msgid "Markdown cache cleared."
+msgstr "تم مسح ذاكرة Markdown المؤقتة."
+
+msgid "Request log emptied."
+msgstr "تم إفراغ سجل الطلبات."
+
+msgid "How agents request Markdown"
+msgstr "كيف يطلب الوكلاء صيغة Markdown"
+
+msgid "Delivery routes"
+msgstr "مسارات التسليم"
+
+msgid "on the page URL"
+msgstr "على رابط الصفحة نفسه"
+
+msgid "A .md suffix on the URL"
+msgstr "لاحقة ‎.md في نهاية الرابط"
+
+msgid "and"
+msgstr "و"
+
+msgid "Keep the Accept header on: it is the route AI agents actually use. The other two are fallbacks for agents that do not send the header."
+msgstr "أبقِ ترويسة Accept مُفعَّلة، فهي المسار الذي تستخدمه وكلاء الذكاء الاصطناعي فعليًا. أما المساران الآخران فهما بديلان للوكلاء التي لا ترسل الترويسة."
+
+msgid "What gets served"
+msgstr "ما الذي يُقدَّم"
+
+msgid "Post types"
+msgstr "أنواع المحتوى"
+
+msgid "Excluded post IDs"
+msgstr "معرّفات المحتوى المستثنى"
+
+msgid "Comma separated. These pages return 404 on the .md URL and stay HTML for agents."
+msgstr "افصل بينها بفاصلة. هذه الصفحات تُرجِع 404 على رابط ‎.md وتبقى HTML أمام الوكلاء."
+
+msgid "Content source"
+msgstr "مصدر المحتوى"
+
+msgid "Post content filters (recommended)"
+msgstr "مرشِّحات محتوى المقال (مُوصى به)"
+
+msgid "Full page render, then strip the theme chrome"
+msgstr "تصيير الصفحة كاملة ثم إزالة عناصر القالب"
+
+msgid "The first option covers Classic, Gutenberg, Elementor and WPBakery, and costs nothing. Choose the full page render only for Bricks or Oxygen, which replace the whole template. It makes one internal HTTP request per uncached page, so it can stall on hosting with a single PHP worker."
+msgstr "الخيار الأول يغطي المحرر التقليدي وGutenberg وElementor وWPBakery بلا أي كلفة إضافية. لا تختر تصيير الصفحة كاملة إلا مع Bricks أو Oxygen، فهما يستبدلان القالب بأكمله. هذا الخيار ينفّذ طلب HTTP داخليًا لكل صفحة غير مخزّنة مؤقتًا، وقد يتعثّر على استضافة ذات عامل PHP واحد."
+
+msgid "Content selectors"
+msgstr "محدِّدات المحتوى"
+
+msgid "One per line, first match wins. Used with the full page render only."
+msgstr "محدِّد واحد في كل سطر، وأول تطابق هو المعتمد. يُستخدم مع تصيير الصفحة كاملة فقط."
+
+msgid "Removed elements"
+msgstr "العناصر المحذوفة"
+
+msgid "One per line. Supports tag, .class, #id and descendant selectors."
+msgstr "محدِّد واحد في كل سطر. يدعم اسم الوسم و‎.class و‎#id ومحدِّدات الأبناء."
+
+msgid "Frontmatter"
+msgstr "البيانات الوصفية"
+
+msgid "YAML frontmatter"
+msgstr "بيانات YAML الوصفية"
+
+msgid "Add a metadata block at the top of every document"
+msgstr "إضافة كتلة بيانات وصفية في أعلى كل مستند"
+
+msgid "Fields"
+msgstr "الحقول"
+
+msgid "Title"
+msgstr "العنوان"
+
+msgid "Description"
+msgstr "الوصف"
+
+msgid "Canonical URL"
+msgstr "الرابط المعياري"
+
+msgid "Published date"
+msgstr "تاريخ النشر"
+
+msgid "Modified date"
+msgstr "تاريخ التعديل"
+
+msgid "Author"
+msgstr "الكاتب"
+
+msgid "Categories"
+msgstr "التصنيفات"
+
+msgid "Tags"
+msgstr "الوسوم"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid "Add SKU, price, currency, stock status and rating to product frontmatter"
+msgstr "إضافة رمز المنتج والسعر والعملة وحالة المخزون والتقييم إلى بيانات المنتج الوصفية"
+
+msgid "These live in post meta, not in the rendered page, so an edge converter cannot produce them."
+msgstr "هذه البيانات مخزَّنة في حقول المنتج لا في الصفحة المعروضة، ولذلك لا يمكن لمُحوِّل يعمل على الحافة أن يستخرجها."
+
+msgid "Search engines and signals"
+msgstr "محركات البحث والإشارات"
+
+msgid "Safety"
+msgstr "الحماية"
+
+msgid "Skip pages your SEO plugin marks noindex"
+msgstr "تجاوز الصفحات التي تُعلّمها إضافة السيو بـ noindex"
+
+msgid "Send X-Robots-Tag: noindex on .md and query-string URLs"
+msgstr "إرسال ‎X-Robots-Tag: noindex على روابط ‎.md وروابط مُعامِلات الاستعلام"
+
+msgid "The noindex header is never sent on the page URL itself, only on the separate .md and query-string addresses. Those are duplicates of a real page; the page URL is not."
+msgstr "لا تُرسَل ترويسة noindex أبدًا على رابط الصفحة نفسه، بل على عناوين ‎.md ومُعامِلات الاستعلام المنفصلة فقط، لأنها نسخ مكررة من صفحة حقيقية، أما رابط الصفحة فليس كذلك."
+
+msgid "Content-Signal header"
+msgstr "ترويسة Content-Signal"
+
+msgid "States how you allow the content to be used. Leave empty to send nothing. The default permits search and answering, and declines model training."
+msgstr "تُحدِّد الاستخدامات التي تسمح بها لمحتواك. اتركها فارغة إن كنت لا تريد إرسال شيء. القيمة الافتراضية تسمح بالبحث والإجابة وترفض التدريب على النماذج."
+
+msgid "Cache"
+msgstr "التخزين المؤقت"
+
+msgid "Markdown cache"
+msgstr "ذاكرة Markdown المؤقتة"
+
+msgid "Store converted documents on disk"
+msgstr "حفظ المستندات المُحوَّلة على القرص"
+
+msgid "Currently holding %d documents. Cleared automatically when a post is edited."
+msgstr "تحتوي حاليًا على %d مستند. تُمسَح تلقائيًا عند تعديل أي محتوى."
+
+msgid "Expiry"
+msgstr "مدة الصلاحية"
+
+msgid "seconds"
+msgstr "ثانية"
+
+msgid "Set 0 to keep documents until the post changes. Use a value only if your content depends on something outside the post, such as a live feed."
+msgstr "اضبطها على 0 للاحتفاظ بالمستندات حتى يتغيّر المحتوى. لا تضع قيمة إلا إذا كان محتواك يعتمد على مصدر خارجي مثل تغذية حيّة."
+
+msgid "Request log"
+msgstr "سجل الطلبات"
+
+msgid "Logging"
+msgstr "التسجيل"
+
+msgid "Record which agents request Markdown"
+msgstr "تسجيل الوكلاء الذين يطلبون صيغة Markdown"
+
+msgid "Visitor IPs"
+msgstr "عناوين IP للزوار"
+
+msgid "Store a one-way hash"
+msgstr "حفظ بصمة تشفيرية أحادية الاتجاه"
+
+msgid "Do not store anything"
+msgstr "عدم حفظ أي شيء"
+
+msgid "Raw IP addresses are never written. The hash lets you count unique clients without keeping personal data."
+msgstr "لا تُكتب عناوين IP الصريحة إطلاقًا. البصمة تتيح لك عدّ العملاء المختلفين دون الاحتفاظ ببيانات شخصية."
+
+msgid "Keep entries for"
+msgstr "الاحتفاظ بالسجلات لمدة"
+
+msgid "days"
+msgstr "يوم"
+
+msgid "Row limit"
+msgstr "الحد الأقصى للسجلات"
+
+msgid "Save changes"
+msgstr "حفظ التغييرات"
+
+msgid "Clear Markdown cache"
+msgstr "مسح ذاكرة Markdown المؤقتة"
+
+msgid "Logging is off, so nothing new will appear here. Turn it on under Settings."
+msgstr "التسجيل مُعطَّل، ولذلك لن يظهر هنا أي جديد. فعِّله من الإعدادات."
+
+msgid "%s ago"
+msgstr "منذ %s"
+
+msgid "Nothing yet"
+msgstr "لا شيء بعد"
+
+msgid "Markdown requests"
+msgstr "طلبات Markdown"
+
+msgid "Since logging started"
+msgstr "منذ بدء التسجيل"
+
+msgid "Last 7 days"
+msgstr "آخر 7 أيام"
+
+msgid "Most recent request"
+msgstr "أحدث طلب"
+
+msgid "Distinct agents"
+msgstr "الوكلاء المختلفون"
+
+msgid "Clients that asked for Markdown"
+msgstr "العملاء الذين طلبوا صيغة Markdown"
+
+msgid "Tokens delivered"
+msgstr "الرموز المُسلَّمة"
+
+msgid "Estimated, across all responses"
+msgstr "تقدير تقريبي عبر جميع الردود"
+
+msgid "Requests over the last 30 days"
+msgstr "الطلبات خلال آخر 30 يومًا"
+
+msgid "One bar per day. Steady growth matters more than any single spike."
+msgstr "عمود لكل يوم. النمو المطّرد أهم من أي قفزة مفردة."
+
+msgid "%1$s — %2$s requests"
+msgstr "%1$s — %2$s طلب"
+
+msgid "peak %s / day"
+msgstr "الذروة %s في اليوم"
+
+msgid "Who is asking"
+msgstr "من يطلب"
+
+msgid "Identified from the user agent of each request."
+msgstr "يُستدَل عليه من معرّف العميل في كل طلب."
+
+msgid "Most requested pages"
+msgstr "أكثر الصفحات طلبًا"
+
+msgid "What agents came for. Thin pages here are worth filling in."
+msgstr "ما جاء الوكلاء من أجله. الصفحات ضعيفة المحتوى هنا تستحق الإثراء."
+
+msgid "How they asked"
+msgstr "كيف طلبوا"
+
+msgid "The Accept header is the route real AI agents use. Heavy use of the other two suggests something is pointing at them directly."
+msgstr "ترويسة Accept هي المسار الذي تستخدمه وكلاء الذكاء الاصطناعي الحقيقية. كثرة الاعتماد على المسارين الآخرين تعني غالبًا أن جهة ما توجّه إليهما مباشرة."
+
+msgid "Accept header"
+msgstr "ترويسة Accept"
+
+msgid ".md address"
+msgstr "عنوان ‎.md"
+
+msgid "Query string"
+msgstr "مُعامِلات الاستعلام"
+
+msgid "Empty the log"
+msgstr "إفراغ السجل"
+
+msgid "Nothing recorded yet."
+msgstr "لم يُسجَّل شيء بعد."
+
+msgid "A page cache can answer a request before WordPress runs. When that happens no plugin can intervene, and an agent asking for Markdown gets a stored HTML copy instead. These rules tell the cache to step aside for those requests."
+msgstr "قد يستجيب التخزين المؤقت للصفحات لطلب ما قبل أن يعمل ووردبريس أصلًا. وحين يحدث ذلك لا تستطيع أي إضافة التدخّل، فيحصل الوكيل الذي طلب Markdown على نسخة HTML مخزّنة بدلًا منه. هذه القواعد تجعل التخزين المؤقت يتنحّى أمام تلك الطلبات."
+
+msgid "Detected on this site:"
+msgstr "المُكتشَف على هذا الموقع:"
+
+msgid "Apache and LiteSpeed — add to .htaccess above the WordPress block"
+msgstr "Apache وLiteSpeed — أضِفها إلى ملف ‎.htaccess فوق كتلة ووردبريس"
+
+msgid "Nginx with fastcgi_cache"
+msgstr "Nginx مع fastcgi_cache"
+
+msgid "Cloudflare"
+msgstr "Cloudflare"
+
+msgid "Check that it works"
+msgstr "تأكَّد من أنها تعمل"
+
+msgid "A working setup answers with content-type: text/markdown and an x-markdown-tokens header. If you get text/html back, the page cache is still answering first."
+msgstr "الإعداد السليم يردّ بـ ‎content-type: text/markdown وترويسة ‎x-markdown-tokens. وإذا رجع لك ‎text/html فمعناه أن التخزين المؤقت للصفحات ما زال يردّ أولًا."
+
+msgid "You do not have permission to change these settings."
+msgstr "لا تملك صلاحية تغيير هذه الإعدادات."
+
+msgid "You do not have permission to do that."
+msgstr "لا تملك صلاحية تنفيذ هذا الإجراء."
+
+# Added in 1.3.0
+
+msgid "%1$s documents cached, %2$s on disk"
+msgstr "%1$s مستند في الذاكرة المؤقتة، بحجم %2$s على القرص"
+
+msgid "%1$s of %2$s"
+msgstr "%1$s من %2$s"
+
+msgid "%1$s requests and %2$s tokens since %3$s"
+msgstr "%1$s طلب و%2$s توكن منذ %3$s"
+
+msgid "%1$s tokens instead of %2$s (%3$s%% lighter)"
+msgstr "%1$s توكن بدل %2$s (أخف بنسبة %3$s%%)"
+
+msgid "%d pages listed."
+msgstr "%d صفحة مدرجة."
+
+msgid "%s answered with 304 Not Modified"
+msgstr "%s طلب أُجيب بـ 304 دون تغيير"
+
+msgid "%s detected: apply the rules from the Server rules tab, then run the live test."
+msgstr "تم اكتشاف %s: طبّق القواعد من تبويب قواعد الخادم، ثم شغّل الاختبار المباشر."
+
+msgid "%s lighter than the HTML page"
+msgstr "أخف من صفحة HTML بنسبة %s"
+
+msgid "%s ms"
+msgstr "%s ملّي ثانية"
+
+msgid "%s new"
+msgstr "%s جديد"
+
+msgid "%s requests faked a crawler name"
+msgstr "%s طلب انتحل اسم زاحف"
+
+msgid "%s unique clients"
+msgstr "%s عميل فريد"
+
+msgid ".md addresses and /llms.txt work."
+msgstr "عناوين ‎.md و‎/llms.txt تعمل."
+
+msgid "12 months"
+msgstr "12 شهرًا"
+
+msgid "24 hours"
+msgstr "24 ساعة"
+
+msgid "30 days"
+msgstr "30 يومًا"
+
+msgid "7 days"
+msgstr "7 أيام"
+
+msgid "90 days"
+msgstr "90 يومًا"
+
+msgid "A cache served Markdown to a browser. Your CDN ignores Vary: Accept — apply the Cloudflare or server rule now."
+msgstr "قدّمت ذاكرة مؤقتة نسخة Markdown لمتصفح. شبكة CDN لديك تتجاهل Vary: Accept — طبّق قاعدة Cloudflare أو الخادم الآن."
+
+msgid "A short map of the site that agents can read in one request, with a link to the Markdown of each page."
+msgstr "خريطة مختصرة للموقع يقرؤها الوكيل في طلب واحد، مع رابط نسخة Markdown لكل صفحة."
+
+msgid "A static llms.txt file exists in the site root and hides the generated one."
+msgstr "يوجد ملف llms.txt ثابت في جذر الموقع ويحجب الملف المُولَّد."
+
+msgid "A static llms.txt file on the server is answering instead of the generated one."
+msgstr "ملف llms.txt ثابت على الخادم يُجيب بدلًا من الملف المُولَّد."
+
+msgid "AI assistants (live)"
+msgstr "مساعدات الذكاء الاصطناعي (مباشر)"
+
+msgid "AI search indexes"
+msgstr "فهارس بحث الذكاء الاصطناعي"
+
+msgid "AI training crawlers"
+msgstr "زواحف تدريب النماذج"
+
+msgid "Accept: text/markdown"
+msgstr "Accept: text/markdown"
+
+msgid "Addresses agents asked for that do not exist."
+msgstr "عناوين طلبها الوكلاء وهي غير موجودة."
+
+msgid "Agent"
+msgstr "الوكيل"
+
+msgid "Agents"
+msgstr "الوكلاء"
+
+msgid "All agents"
+msgstr "كل الوكلاء"
+
+msgid "All routes"
+msgstr "كل المسارات"
+
+msgid "All statuses"
+msgstr "كل الحالات"
+
+msgid "Also download the official IP lists published by OpenAI, Perplexity, Google and Microsoft once a day"
+msgstr "نزّل أيضًا قوائم عناوين IP الرسمية التي تنشرها OpenAI وPerplexity وGoogle وMicrosoft مرة يوميًا"
+
+msgid "Answered %1$d %2$s. Re-save Settings > Permalinks to refresh the rewrite rules."
+msgstr "الرد كان %1$d %2$s. أعد حفظ الإعدادات > الروابط الدائمة لتحديث قواعد إعادة الكتابة."
+
+msgid "Answered %d. Re-save Settings > Permalinks."
+msgstr "الرد كان %d. أعد حفظ الإعدادات > الروابط الدائمة."
+
+msgid "Anyone can claim to be GPTBot. Verification marks each request as verified or fake on the dashboard. The second option makes a daily request to openai.com, perplexity.ai, developers.google.com and bing.com; no data about your site is sent."
+msgstr "أي أحد يستطيع أن يدّعي أنه GPTBot. التحقق يُعلِّم كل طلب في لوحة التحكم بأنه موثَّق أو مزيَّف. الخيار الثاني يرسل طلبًا يوميًا إلى openai.com وperplexity.ai وdevelopers.google.com وbing.com، ولا تُرسَل أي بيانات عن موقعك."
+
+msgid "Available"
+msgstr "متوفر"
+
+msgid "Avg. conversion time"
+msgstr "متوسط زمن التحويل"
+
+msgid "Broken Markdown links"
+msgstr "روابط Markdown معطلة"
+
+msgid "Browsers"
+msgstr "المتصفحات"
+
+msgid "Browsers still get HTML"
+msgstr "المتصفحات ما زالت تستلم HTML"
+
+msgid "Busiest slot: %1$s, %2$s"
+msgstr "أكثر الأوقات نشاطًا: %1$s، %2$s"
+
+msgid "By company"
+msgstr "حسب الشركة"
+
+msgid "Cache folder"
+msgstr "مجلد الذاكرة المؤقتة"
+
+msgid "Cache hit rate"
+msgstr "نسبة الخدمة من الذاكرة المؤقتة"
+
+msgid "Check that Googlebot, Bingbot and Applebot really come from their operators (reverse DNS)"
+msgstr "تحقق من أن Googlebot وBingbot وApplebot قادمة فعلًا من شركاتها (DNS عكسي)"
+
+msgid "Comma separated. These pages return 404 on the .md URL and stay HTML for agents. You can also exclude a single post from its editor sidebar."
+msgstr "مفصولة بفواصل. هذه الصفحات تُرجع 404 على رابط ‎.md وتبقى HTML للوكلاء. يمكنك أيضًا استبعاد أي مقال من الشريط الجانبي في محرره."
+
+msgid "Could not load the data. Try again."
+msgstr "تعذّر تحميل البيانات. حاول مرة أخرى."
+
+msgid "Coverage"
+msgstr "التغطية"
+
+msgid "Crawler verification"
+msgstr "التحقق من الزواحف"
+
+msgid "Dashboard"
+msgstr "لوحة التحكم"
+
+msgid "Day of week and hour, in the site timezone."
+msgstr "اليوم والساعة، بالمنطقة الزمنية للموقع."
+
+msgid "Delete every logged request? This cannot be undone."
+msgstr "حذف كل الطلبات المسجلة؟ لا يمكن التراجع عن ذلك."
+
+msgid "Disabled: make sure a server cron calls wp-cron.php, or log pruning and HTML measurement stall."
+msgstr "معطّل: تأكد من أن مهمة cron على الخادم تستدعي wp-cron.php، وإلا سيتوقف تنظيف السجل وقياس HTML."
+
+msgid "Distinct posts agents opened"
+msgstr "مقالات مختلفة فتحها الوكلاء"
+
+msgid "Do not serve this post as Markdown"
+msgstr "لا تقدّم هذا المقال بصيغة Markdown"
+
+msgid "Done: %s documents generated."
+msgstr "تم: أُنشئ %s مستند."
+
+msgid "Edit"
+msgstr "تحرير"
+
+msgid "Excluded by you"
+msgstr "مستبعد بواسطتك"
+
+msgid "Export CSV"
+msgstr "تصدير CSV"
+
+msgid "Fake"
+msgstr "مزيَّف"
+
+msgid "Featured image"
+msgstr "الصورة البارزة"
+
+msgid "Filter"
+msgstr "تصفية"
+
+msgid "Filter…"
+msgstr "تصفية…"
+
+msgid "Full log"
+msgstr "السجل الكامل"
+
+msgid "Generate all now"
+msgstr "أنشئ الكل الآن"
+
+msgid "Generating %1$s of %2$s…"
+msgstr "جارٍ الإنشاء %1$s من %2$s…"
+
+msgid "Got %s instead. A page cache is answering before WordPress runs: apply the server rules."
+msgstr "وصل %s بدلًا من ذلك. ذاكرة الصفحات المؤقتة تُجيب قبل تشغيل ووردبريس: طبّق قواعد الخادم."
+
+msgid "Health"
+msgstr "الحالة الصحية"
+
+msgid "Hit"
+msgstr "من الذاكرة"
+
+msgid "How much of the site agents have read in this period."
+msgstr "كم قرأ الوكلاء من الموقع في هذه الفترة."
+
+msgid "Identity"
+msgstr "الهوية"
+
+msgid "Independent or unknown"
+msgstr "مستقل أو غير معروف"
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "Last seen"
+msgstr "آخر ظهور"
+
+msgid "Lists last updated %s ago."
+msgstr "آخر تحديث للقوائم منذ %s."
+
+msgid "Live"
+msgstr "مباشر"
+
+msgid "Live activity"
+msgstr "النشاط المباشر"
+
+msgid "Markdown"
+msgstr "Markdown"
+
+msgid "Markdown returned, %1$s tokens, in %2$s ms."
+msgstr "وصلت نسخة Markdown،‏ %1$s توكن، خلال %2$s ملّي ثانية."
+
+msgid "Markdown vs HTML"
+msgstr "Markdown مقابل HTML"
+
+msgid "Marked noindex by your SEO plugin"
+msgstr "مُعلَّم noindex من إضافة السيو"
+
+msgid "Measure each page’s HTML size in the background"
+msgstr "قِس حجم HTML لكل صفحة في الخلفية"
+
+msgid "Measuring the HTML pages…"
+msgstr "جارٍ قياس صفحات HTML…"
+
+msgid "Miss, %d ms"
+msgstr "جديد، %d ملّي ثانية"
+
+msgid "Missing: nothing is converted until your host enables php-xml."
+msgstr "غير موجود: لن يُحوَّل شيء حتى تفعّل الاستضافة php-xml."
+
+msgid "Mixed"
+msgstr "مختلط"
+
+msgid "No broken Markdown links. All good."
+msgstr "لا توجد روابط Markdown معطلة. كل شيء سليم."
+
+msgid "No page cache detected in WordPress."
+msgstr "لم تُكتشف ذاكرة صفحات مؤقتة داخل ووردبريس."
+
+msgid "No published post is eligible. Check the post types under Settings."
+msgstr "لا يوجد مقال منشور مؤهل. راجع أنواع المحتوى في الإعدادات."
+
+msgid "None enabled."
+msgstr "لا شيء مفعّل."
+
+msgid "Not published"
+msgstr "غير منشور"
+
+msgid "Not verifiable"
+msgstr "لا يمكن التحقق"
+
+msgid "Not writable: every request is converted from scratch."
+msgstr "غير قابل للكتابة: كل طلب يُحوَّل من الصفر."
+
+msgid "Nothing recorded in this period yet."
+msgstr "لم يُسجَّل شيء في هذه الفترة بعد."
+
+msgid "Off: the dashboard will not receive new data."
+msgstr "متوقف: لن تصل بيانات جديدة إلى لوحة التحكم."
+
+msgid "One per line. Supports tag, .class, #id and descendant selectors. Used with the full page render only."
+msgstr "واحد في كل سطر. يدعم الوسم و‎.class و‎#id والمحددات المتداخلة. يُستخدم مع عرض الصفحة الكاملة فقط."
+
+msgid "One request to your own site per page, after it changes, so the dashboard can show how many tokens agents saved. Nothing leaves your server."
+msgstr "طلب واحد إلى موقعك نفسه لكل صفحة بعد تعديلها، لتعرض لوحة التحكم كم توكن وفّر الوكلاء. لا يخرج شيء من خادمك."
+
+msgid "Open the dashboard"
+msgstr "افتح لوحة التحكم"
+
+msgid "Open the new dashboard"
+msgstr "افتح لوحة التحكم الجديدة"
+
+msgid "Optional. A few sentences about who you are and what the site covers, placed under the site name."
+msgstr "اختياري. بضع جمل عنك وعمّا يغطيه الموقع، تُوضع تحت اسم الموقع."
+
+msgid "Or run the live test from the dashboard."
+msgstr "أو شغّل الاختبار المباشر من لوحة التحكم."
+
+msgid "Other"
+msgstr "أخرى"
+
+msgid "Other agents"
+msgstr "وكلاء آخرون"
+
+msgid "PHP DOM extension"
+msgstr "امتداد PHP DOM"
+
+msgid "Page"
+msgstr "الصفحة"
+
+msgid "Page cache"
+msgstr "ذاكرة الصفحات المؤقتة"
+
+msgid "Pages"
+msgstr "الصفحات"
+
+msgid "Pages listed per content type"
+msgstr "عدد الصفحات المدرجة لكل نوع محتوى"
+
+msgid "Pages read"
+msgstr "الصفحات المقروءة"
+
+msgid "Password protected"
+msgstr "محمي بكلمة مرور"
+
+msgid "Path or user agent"
+msgstr "المسار أو وكيل المستخدم"
+
+msgid "Plain permalinks: agents fall back to ?format=md."
+msgstr "روابط دائمة عادية: يلجأ الوكلاء إلى ‎?format=md."
+
+msgid "Pretty permalinks"
+msgstr "الروابط الدائمة المخصصة"
+
+msgid "Publish an llms.txt index of every page served as Markdown"
+msgstr "انشر فهرس llms.txt لكل صفحة تُقدَّم بصيغة Markdown"
+
+msgid "Rawi MD updated from %1$s to %2$s."
+msgstr "تم تحديث راوي MD من %1$s إلى %2$s."
+
+msgid "Rawi MD — AI agents"
+msgstr "راوي MD — وكلاء الذكاء الاصطناعي"
+
+msgid "Refresh"
+msgstr "تحديث"
+
+msgid "Removed from post content"
+msgstr "يُحذف من محتوى المقال"
+
+msgid "Removed from the full page"
+msgstr "يُحذف من الصفحة الكاملة"
+
+msgid "Requests"
+msgstr "الطلبات"
+
+msgid "Requests a page the way an agent and a browser would, through every cache in front of the site."
+msgstr "يطلب صفحة كما يفعل الوكيل والمتصفح، عبر كل طبقات الذاكرة المؤقتة أمام الموقع."
+
+msgid "Requests appear here as soon as an AI agent asks for Markdown. Run the live test below to send the first one."
+msgstr "تظهر الطلبات هنا فور أن يطلب وكيل ذكاء اصطناعي نسخة Markdown. شغّل الاختبار المباشر بالأسفل لإرسال أول طلب."
+
+msgid "Requests over time"
+msgstr "الطلبات عبر الزمن"
+
+msgid "Route"
+msgstr "المسار"
+
+msgid "Run live test"
+msgstr "شغّل اختبارًا مباشرًا"
+
+msgid "Runs after the response is sent; agents never wait."
+msgstr "يعمل بعد إرسال الرد، فلا ينتظر الوكيل أبدًا."
+
+msgid "Sample page"
+msgstr "صفحة تجريبية"
+
+msgid "Saved"
+msgstr "التوفير"
+
+msgid "Scripts and tools"
+msgstr "سكربتات وأدوات"
+
+msgid "Search engine visibility"
+msgstr "الظهور في محركات البحث"
+
+msgid "Search engines"
+msgstr "محركات البحث"
+
+msgid "Served as Markdown"
+msgstr "يُقدَّم بصيغة Markdown"
+
+msgid "Set either to 0 for no limit."
+msgstr "اجعل أيًّا منهما 0 لإلغاء الحد."
+
+msgid "Share"
+msgstr "النسبة"
+
+msgid "Stacked by agent. Click a name in the legend to hide it."
+msgstr "مُكدَّسة حسب الوكيل. اضغط اسمًا في المفتاح لإخفائه."
+
+msgid "Status"
+msgstr "الحالة"
+
+msgid "Testing…"
+msgstr "جارٍ الاختبار…"
+
+msgid "The dashboard needs JavaScript."
+msgstr "لوحة التحكم تحتاج إلى JavaScript."
+
+msgid "The site discourages search engines, so nothing is served while \"Skip noindex pages\" is on."
+msgstr "الموقع يمنع محركات البحث، لذلك لا يُقدَّم شيء ما دام خيار \"تخطي صفحات noindex\" مفعّلًا."
+
+msgid "The whole site discourages search engines"
+msgstr "الموقع بالكامل يمنع محركات البحث"
+
+msgid "This post type is not enabled"
+msgstr "نوع المحتوى هذا غير مفعّل"
+
+msgid "This server cannot finish a response early, so DNS checks are skipped. IP list checks still work."
+msgstr "هذا الخادم لا يستطيع إنهاء الرد مبكرًا، لذا تُتخطى فحوص DNS. فحوص قوائم IP ما زالت تعمل."
+
+msgid "Time"
+msgstr "الوقت"
+
+msgid "Token savings"
+msgstr "توفير التوكنز"
+
+msgid "Tokens"
+msgstr "التوكنز"
+
+msgid "Tokens saved"
+msgstr "التوكنز الموفَّرة"
+
+msgid "Total"
+msgstr "الإجمالي"
+
+msgid "Type"
+msgstr "النوع"
+
+msgid "Unchecked"
+msgstr "لم يُفحص"
+
+msgid "Updated %s"
+msgstr "حُدِّث %s"
+
+msgid "Used with the content filters. Keep it short: only share buttons and widgets that plugins inject into the content."
+msgstr "يُستخدم مع فلاتر المحتوى. اجعلها قصيرة: أزرار المشاركة والودجات التي تحقنها الإضافات في المحتوى فقط."
+
+msgid "Verification is off"
+msgstr "التحقق متوقف"
+
+msgid "Verified"
+msgstr "موثَّق"
+
+msgid "Verified crawlers"
+msgstr "زواحف موثَّقة"
+
+msgid "View Markdown"
+msgstr "عرض Markdown"
+
+msgid "Visitors are unaffected."
+msgstr "الزوار لا يتأثرون."
+
+msgid "WP-Cron"
+msgstr "WP-Cron"
+
+msgid "What agents came for, and how much lighter the Markdown is than the page."
+msgstr "ما جاء الوكلاء من أجله، وكم نسخة Markdown أخف من الصفحة."
+
+msgid "When agents visit"
+msgstr "متى يزور الوكلاء"
+
+msgid "Who is reading"
+msgstr "من يقرأ"
+
+msgid "Word count"
+msgstr "عدد الكلمات"
+
+msgid "Writable"
+msgstr "قابل للكتابة"
+
+msgid "Your settings and every logged request were kept."
+msgstr "تم الاحتفاظ بإعداداتك وبكل الطلبات المسجلة."
+
+msgid "agent requests in the last 30 days"
+msgstr "طلب من الوكلاء في آخر 30 يومًا"
+
+msgid "cache"
+msgstr "من الذاكرة"
+
+msgid "fresh"
+msgstr "جديد"
+
+msgid "llms.txt"
+msgstr "llms.txt"
+
+msgid "llms.txt fetched %s times"
+msgstr "تم جلب llms.txt ‏%s مرة"
+
+msgid "llms.txt introduction"
+msgstr "مقدمة llms.txt"
+
+msgid "new this period"
+msgstr "جديد في هذه الفترة"
+
+msgid "not found"
+msgstr "غير موجود"
+
+msgid "not modified"
+msgstr "دون تغيير"
+
+msgid "of documents served from cache"
+msgstr "من المستندات قُدِّمت من الذاكرة المؤقتة"
+
+msgid "per uncached document"
+msgstr "لكل مستند غير مخزَّن"
+
+msgid "requests"
+msgstr "طلب"
+
+msgid "requests, last 7 days"
+msgstr "طلب، آخر 7 أيام"
+
+msgid "vs previous period"
+msgstr "مقارنة بالفترة السابقة"
+
+msgid "%s request"
+msgid_plural "%s requests"
+msgstr[0] "لا طلبات"
+msgstr[1] "طلب واحد"
+msgstr[2] "طلبان"
+msgstr[3] "%s طلبات"
+msgstr[4] "%s طلبًا"
+msgstr[5] "%s طلب"
+
+# Added in 1.3.0
+
+msgid "%s pages"
+msgstr "%s صفحة"
+
+msgid "%s pages scored"
+msgstr "تم تقييم %s صفحة"
+
+msgid "A score for each page, from the Markdown agents receive."
+msgstr "درجة لكل صفحة، محسوبة من نسخة Markdown التي يستلمها الوكلاء."
+
+msgid "A tiny inline script checks where the visitor came from. Only when it was an AI assistant does it send one request to your own site. No cookies, nothing sent to anyone else, and works behind page caches."
+msgstr "سكربت صغير داخل الصفحة يتحقق من أين جاء الزائر. فقط إن كان قادمًا من مساعد ذكاء اصطناعي يرسل طلبًا واحدًا إلى موقعك نفسه. بلا كوكيز، ولا يُرسَل شيء لأي طرف آخر، ويعمل خلف ذاكرة الصفحات المؤقتة."
+
+msgid "AI readiness"
+msgstr "الجاهزية للذكاء الاصطناعي"
+
+msgid "Add alt text to images. Without it an agent sees an image it cannot describe."
+msgstr "أضف نصًا بديلًا للصور. بدونه يرى الوكيل صورة لا يستطيع وصفها."
+
+msgid "Average score"
+msgstr "متوسط الدرجة"
+
+msgid "Clear headings"
+msgstr "عناوين واضحة"
+
+msgid "Count people who arrive from ChatGPT, Perplexity, Gemini, Copilot, Claude and other assistants"
+msgstr "احسب الزوار القادمين من ChatGPT وPerplexity وGemini وCopilot وClaude وغيرها من المساعدات"
+
+msgid "Crawler reads"
+msgstr "قراءات الزواحف"
+
+msgid "Crawler reads per visit"
+msgstr "قراءات الزواحف لكل زيارة"
+
+msgid "Enough substance"
+msgstr "محتوى كافٍ"
+
+msgid "Fair (50–79)"
+msgstr "متوسط (50–79)"
+
+msgid "Fix these first"
+msgstr "ابدأ بإصلاح هذه"
+
+msgid "From"
+msgstr "المصدر"
+
+msgid "Generate the Markdown in the background as soon as a post is published or updated"
+msgstr "أنشئ نسخة Markdown في الخلفية فور نشر المقال أو تحديثه"
+
+msgid "Good (80+)"
+msgstr "جيد (80+)"
+
+msgid "Has a summary"
+msgstr "يوجد ملخص"
+
+msgid "Images described"
+msgstr "الصور موصوفة"
+
+msgid "Internal links"
+msgstr "روابط داخلية"
+
+msgid "Light Markdown"
+msgstr "Markdown خفيف"
+
+msgid "Link to related pages on your site so agents can follow the topic."
+msgstr "اربط بصفحات ذات صلة في موقعك ليتتبع الوكلاء الموضوع."
+
+msgid "Long pages read better with a list or a table for steps, specs or comparisons."
+msgstr "الصفحات الطويلة تُقرأ أفضل مع قائمة أو جدول للخطوات أو المواصفات أو المقارنات."
+
+msgid "Lower is better: fewer reads needed for each visitor"
+msgstr "الأقل أفضل: قراءات أقل لكل زائر"
+
+msgid "Most common issues"
+msgstr "أكثر المشكلات تكرارًا"
+
+msgid "Needs work (<50)"
+msgstr "يحتاج تحسينًا (<50)"
+
+msgid "No page has been scored yet. Generate the cache to score every page."
+msgstr "لم تُقيَّم أي صفحة بعد. أنشئ الذاكرة المؤقتة لتقييم كل الصفحات."
+
+msgid "No visitors from AI assistants yet in this period."
+msgstr "لا يوجد زوار من مساعدات الذكاء الاصطناعي في هذه الفترة بعد."
+
+msgid "Not updated for over a year. Answer engines prefer current information."
+msgstr "لم يُحدَّث منذ أكثر من سنة. محركات الإجابة تفضّل المعلومات الحديثة."
+
+msgid "Over 25,000 tokens: many agents truncate a page this long. Consider splitting it."
+msgstr "أكثر من 25,000 توكن: كثير من الوكلاء يقتطعون صفحة بهذا الطول. فكّر في تقسيمها."
+
+msgid "Pages AI sends people to"
+msgstr "صفحات يرسل إليها الذكاء الاصطناعي الزوار"
+
+msgid "Pages are scored when their Markdown is generated. Use \"Generate all now\" to score the rest."
+msgstr "تُقيَّم الصفحات عند إنشاء نسخة Markdown لها. استخدم \"أنشئ الكل الآن\" لتقييم الباقي."
+
+msgid "People who clicked through to your site from an AI assistant. This is what being read is worth."
+msgstr "أشخاص ضغطوا رابط موقعك من داخل مساعد ذكاء اصطناعي. هذه هي القيمة الحقيقية لأن يُقرأ موقعك."
+
+msgid "Prepare on publish"
+msgstr "التجهيز عند النشر"
+
+msgid "Reasonable size"
+msgstr "حجم معقول"
+
+msgid "Recently updated"
+msgstr "محدَّث حديثًا"
+
+msgid "Referred visits"
+msgstr "زيارات محالة"
+
+msgid "Split long content with H2/H3 headings and do not skip levels. Agents chunk by heading."
+msgstr "قسّم المحتوى الطويل بعناوين H2/H3 ولا تقفز بين المستويات. الوكلاء يقسّمون النص حسب العناوين."
+
+msgid "Structured content"
+msgstr "محتوى منظم"
+
+msgid "The Markdown is not much lighter than the HTML: check the removal lists for leftover theme parts."
+msgstr "نسخة Markdown ليست أخف كثيرًا من HTML: راجع قوائم الحذف لبقايا القالب."
+
+msgid "The first agent to arrive gets a ready document instead of waiting for a conversion, and the page gets its readiness score straight away."
+msgstr "أول وكيل يصل يجد المستند جاهزًا بدل انتظار التحويل، وتحصل الصفحة على درجة جاهزيتها فورًا."
+
+msgid "They are counted as soon as someone follows a link from ChatGPT, Perplexity, Gemini, Copilot, Claude or another assistant."
+msgstr "يُحسَبون فور أن يتبع أحد رابطًا من ChatGPT أو Perplexity أو Gemini أو Copilot أو Claude أو مساعد آخر."
+
+msgid "Thin pages are rarely cited. Aim for at least 300 words (80 for products)."
+msgstr "الصفحات الضعيفة نادرًا ما يُستشهد بها. استهدف 300 كلمة على الأقل (80 للمنتجات)."
+
+msgid "Top assistant"
+msgstr "أكثر مساعد"
+
+msgid "Unique visitors"
+msgstr "زوار فريدون"
+
+msgid "Visitor tracking is off. Turn it on under Settings to see who AI sends your way."
+msgstr "تتبع الزوار متوقف. فعّله من الإعدادات لترى من يرسله الذكاء الاصطناعي إليك."
+
+msgid "Visitors sent by AI"
+msgstr "زوار جاؤوا من الذكاء الاصطناعي"
+
+msgid "Visits"
+msgstr "الزيارات"
+
+msgid "Write an excerpt or an SEO meta description. Agents quote it as the page summary."
+msgstr "اكتب مقتطفًا أو وصف ميتا للسيو. الوكلاء يقتبسونه كملخص للصفحة."
+
+msgid "visitors sent by AI assistants in the last 30 days"
+msgstr "زائر أرسلته مساعدات الذكاء الاصطناعي في آخر 30 يومًا"
