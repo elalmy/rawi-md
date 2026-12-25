@@ -1,4 +1,4 @@
-<a href="https://ahmed-abdelhamed.com/rawi-md/"><img src=".wordpress-org/banner-1544x500.png" alt="Rawi MD — Markdown for AI Crawlers"></a>
+<a href="https://ahmed-abdelhamed.com/en/rawi-md/"><img src=".wordpress-org/banner-1544x500.png" alt="Rawi MD — Markdown for AI Crawlers"></a>
 
 # Rawi MD — Markdown for AI Crawlers
 
@@ -10,7 +10,7 @@
 
 Serves a clean Markdown copy of your WordPress posts, pages and products to ChatGPT, Claude and other AI agents, at the same URL your visitors already use.
 
-**[Product page](https://ahmed-abdelhamed.com/rawi-md/)** · **[All my products](https://ahmed-abdelhamed.com/products/)** · **[About the author](https://ahmed-abdelhamed.com/about/)**
+**[Product page](https://ahmed-abdelhamed.com/en/rawi-md/)** · **[All my products](https://ahmed-abdelhamed.com/en/products/)** · **[About the author](https://ahmed-abdelhamed.com/en/about/)**
 
 ## Why this plugin
 
@@ -84,9 +84,9 @@ Request logs stay in your own database and IP addresses are stored only as one-w
 
 ## Author
 
-Built by **[Ahmed Abdelhamed](https://ahmed-abdelhamed.com/about/)**, a media buyer and WordPress developer. This plugin is one of the [products and free tools](https://ahmed-abdelhamed.com/products/) I build from problems I meet in client work.
+Built by **[Ahmed Abdelhamed](https://ahmed-abdelhamed.com/en/about/)**, a media buyer and WordPress developer. This plugin is one of the [products and free tools](https://ahmed-abdelhamed.com/en/products/) I build from problems I meet in client work.
 
-Found a bug or have an idea? [Open an issue](https://github.com/elalmy/rawi-md/issues). For guides and details, see the [Rawi MD page](https://ahmed-abdelhamed.com/rawi-md/).
+Found a bug or have an idea? [Open an issue](https://github.com/elalmy/rawi-md/issues). For guides and details, see the [Rawi MD page](https://ahmed-abdelhamed.com/en/rawi-md/).
 
 ## License
 
